@@ -12,3 +12,7 @@ CAM (Content Addressable Memory) is a type of memory used by Cisco Switches whic
 * In addition to this, the port of arrival and the VLAN are also recorded alongside a timestamp.
   * If a learned MAC Address moves to another port, the address and timestamp are rerecorded for the most recent arrival port, and the previous entry is deleted.
   * If a learned MAC Address is already present in the correct port on the table and new traffic is received, only it's timestamp is updated.
+
+***
+To view the contents of the CAM table, you can use the command "show mac address-table". In this example I searched for dynamically learned MAC Addresses.
+<img src="https://github.com/user-attachments/assets/2d654e59-728f-4ea9-8810-58f3f865cefa" width="500px">
