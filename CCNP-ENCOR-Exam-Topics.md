@@ -3,5 +3,5 @@
   * [High-level explanation of Network Design Topics](High-level-explanation-of-Network-Design-Topics)
   * [High Availability Techniques & Protocols](High-Availability-Techniques-&-Protocols)
 * 1.6 - Hardware and Software Switching & Routing Mechanisms
-  * [Cisco Express Forwarding](Cisco-Express-Forwarding)
+  * [Layer 3 Packet Forwarding](Layer-3-Packet-Forwarding)
   * [CAM Memory and TCAM Memory](CAM-Memory-and-TCAM-Memory)
