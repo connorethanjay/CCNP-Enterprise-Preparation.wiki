@@ -32,3 +32,12 @@ Cisco Express Forwarding maintains it's own tables / information bases.
   * Has information about directly connected devices.
   * Adjacency = reachable via a single Layer 2 (link layer) hop.
   * Layer 2 next-hop addresses are maintained in the table.
+
+Cisco Express Forwarding can be enabled in one of two modes:
+
+Central CEF:
+
+In Central mode, the route processor will perform the express forwarding. The FIB and adjacency tables will reside on the route processor. Use this if line cards are not available for CEF forwarding, or if you need to use features incompatible with Distributed CEF forwarding (See below).
+
+Distributed CEF: In dCEF, line cards (a line card is an IO module / expansion card which provides ports for transmitting/receiving network traffic) will perform the express forwarding on their own (maintaining identical copies of the FIB and adjacency tables). This relives stress from the main processor. dCEF uses Inter-process communication (FOR-210 w/ Prof. Khader) to synchronize the FIB and adjacency table between the route processor and line cards.
+
