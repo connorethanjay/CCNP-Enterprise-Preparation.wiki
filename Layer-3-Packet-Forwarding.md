@@ -1,11 +1,11 @@
 
-## Notes on Packet Switching
+## Notes on L3 Packet Switching / Forwarding
 
-Packet Switching can be either very efficient or very inefficient for the CPU.
+Packet Switching can be either very efficient or very inefficient for the CPU depending on the method.
 
 Process Switching (the oldest method for Packet Switching back in the 1980s - 1990s) would analyze every packet using the Router's CPU, compare each packet to the Routing table, and forward those packets out to the correct interface.
 
-This became incredibly inefficient with much faster networking standards (eg. Gigabit and 10 Gigabit Ethernet).
+This is incredibly inefficient with much faster networking speeds (eg. Gigabit and 10 Gigabit Ethernet).
 
 Common uses for Process Switching:
 
