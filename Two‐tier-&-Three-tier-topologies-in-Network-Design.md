@@ -1,4 +1,4 @@
-# High level explanation of the need for Network Design
+## High level explanation of the need for Network Design
 
 A network must be able to support the exchange of various types of traffic, eg. files, email, VoIP calling, and video applications (eg. Zoom calling). 
 
