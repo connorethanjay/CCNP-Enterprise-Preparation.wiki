@@ -1,2 +1,2 @@
 # High Availability Techniques & Protocols
-* [FHRP, VRRP, and HSRP]()
+* [Layer 3 Redundancy Protocols](Layer-3-Redundancy-Protocols)
