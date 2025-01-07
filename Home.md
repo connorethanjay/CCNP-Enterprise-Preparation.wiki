@@ -7,4 +7,4 @@ Notes will be stored in the Repository Wiki Tab, while any files (eg. GNS3 Proje
 ***
 ### [CCNP ENCOR Exam Topics](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study/wiki/CCNP-ENCOR-Exam-Topics)
 
-### [CCNP ENARSI Exam Topics, Beginning Spring 2026](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study/wiki/CCNP-ENCOR-Exam-Topics)
+### [CCNP ENARSI Exam Topics, Beginning Spring 2026](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study/wiki/CCNP-ENARSI-Exam-Topics)
