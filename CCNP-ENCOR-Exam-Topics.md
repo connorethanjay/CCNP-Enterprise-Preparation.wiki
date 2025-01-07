@@ -7,7 +7,7 @@ Note: Anything with ** has not been started, or is very incomplete.
   * 1.1a.2 [Cloud & Fabric Technologies](Cloud-&-Fabric-Technologies) **
   * 1.1b.1 [Layer 3 Redundancy Protocols](Layer-3-Redundancy-Protocols)
   * 1.1b.2 [Stateful Switchover](Stateful-Switchover) **
-* 1.2 - Wireless Network Design principles **
+* 1.2 - Wireless Network Design Principles **
   * 1.2.a - Wireless Lan Controller Deployment Models **
   * 1.2.b - Location services in wireless network design **
   * 1.2.c - Client density in wireless network design **
