@@ -5,8 +5,9 @@ Note: Anything with ** has not been started, or is very incomplete.
 * 1.1 - Explain and/or configure design principles used in Enterprise Networks
   * 1.1a.1 [Two tier and Three tier Network Topologies](Two‐tier-&-Three-tier-topologies-in-Network-Design)
   * 1.1a.2 [Cloud & Fabric Technologies](Cloud-&-Fabric-Technologies) **
-  * 1.1b.1 [Layer 3 Redundancy Protocols](Layer-3-Redundancy-Protocols) **
-  * 1.1b.2 [Stateful Switchover](Stateful-Switchover) **
+  * 1.1b.1 [Implementing Network Redundancy](Implementing-Network-Redundancy)
+  * 1.1b.2 [Layer 3 Redundancy Protocols](Layer-3-Redundancy-Protocols) **
+  * 1.1b.3 [Stateful Switchover](Stateful-Switchover) **
 * 1.2 - Describe Wireless Network Design principles **
   * 1.2.a - Wireless Lan Controller Deployment Models **
   * 1.2.b - Location services in wireless network design **
