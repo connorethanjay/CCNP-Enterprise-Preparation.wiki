@@ -18,7 +18,7 @@
   * 1.9.f Metrics
 * 1.10 Troubleshoot OSPF (v2/v3)
   * 1.10.a Address families (IPv4, IPv6)
-  * 1.10.b Neighbor relationship and authentication
+  * 1.10.b [[Neighbor relationship and authentication]]
   * 1.10.c Network types, area types, and router types
     * 1.10.c.i Point-to-point, multipoint, broadcast, nonbroadcast
     * 1.10.c.ii Area type: backbone, normal, transit, stub, NSSA, totally stub
