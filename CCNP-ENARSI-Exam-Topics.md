@@ -24,7 +24,7 @@
     * 1.10.c.ii Area type: backbone, normal, transit, stub, NSSA, totally stub
     * 1.10.c.iii Internal router, backbone router, ABR, ASBR
     * 1.10.c.iv Virtual link
-  * 1.10.d Path preference
+  * 1.10.d [[Path preference]]
 * 1.11 Troubleshoot BGP (Internal and External, unicast, and VRF-Lite)
   * 1.11.a Address families (IPv4, IPv6)
   * 1.11.b Neighbor relationship and authentication (next-hop, mulithop, 4-byte AS, private AS, route refresh, synchronization, operation, peer group, states and timers)
