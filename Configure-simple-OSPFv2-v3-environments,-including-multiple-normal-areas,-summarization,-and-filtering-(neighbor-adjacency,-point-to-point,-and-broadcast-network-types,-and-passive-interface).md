@@ -22,7 +22,7 @@ OSPF offers faster convergence and scales much better with larger (much larger!)
 * NSSA Areas - Used to import BGP prefixes as a type 7 LSA instead of a type 5 LSA. All the routers in the area must be configured as NSSA
 # OSPF Routing Protocol Messages
 
-* Hello packet - OSPF-enabled routers send hello packets out all OSPF-enabled interfaces to determine if a neighbor is present. If a neighbor is present, the routers will attempt to establish a neighbor adjacency. For a router to become adjacent with another router, they both must belong to the same area.
+* Hello packet - OSPF-enabled routers send hello packets out all OSPF-enabled interfaces to determine if a neighbor is present. If a neighbor is present, the routers will attempt to establish a neighbor adjacency. For a router to become adjacent with another router, they both must belong to the same area. They must also have the same subnet, timers, authentication (eg. password) and area type / stub flags.
 
 * Database Description packet - Contains an abbreviated list of the link-state database, and is used by receiving routers to check against their own local LSDB. The database must be identical on all routers within an OSFP area to construct an accurate SPF tree.
 
