@@ -14,8 +14,31 @@ OSPF offers faster convergence and scales much better with larger (much larger!)
 ![image](https://github.com/JeC0nn0r/CNCS-Tech-Portfolio/assets/157050630/a2e86f02-1832-45aa-8cec-1478180b49d6)
 
 * Metric - A routing metric is the value or criteria to compare and select the best route. In the case of OSPF, OSPF "cost" is a metric used to calculate the best path, and is determined by adding up the cost in terms of Bandwidth of individual links that make up the path. 
+
 ![image](https://github.com/JeC0nn0r/CNCS-Tech-Portfolio/assets/157050630/7d1f1336-c0ed-4e2e-881d-af3ff301c7f4)
 
+The cost of an OSPF link is calculated by dividing the reference bandwith by the interface bandwith.
+
+* The default reference bandwith is 100,000,000 bits per second, or 100 Mbps. This can be changed.
+  * If you were to calculate the cost of a 100Mpbs link, your cost for that link would be 1.
+
+* 1 Mbps - 100
+* 10 Mbps - 10
+* 100 Mbps - 1
+* 1 Gbps - By default anything over 100mbps is also 1.
+
+![image](https://github.com/user-attachments/assets/d2bbce15-bd13-41fd-ac65-2c040137decb)
+
+* The most efficient path from PC1 to PC2 in this case is from R1 > R2 > R3. This would have a cost of 3.
+  * Taking the path from R1 straight to R3 would cost 11.
+
+## Adjusting reference bandwidth
+
+The following command changes the default reference bandwidth used in OSPF calculations.
+* `Router(config-router)# auto-cost reference-bandwidth <bandwidth in Mbps> `
+
+The following command changes the default reference bandwidth used in OSPF calculations to 1 gbps.
+* `Router(config-router)# auto-cost reference-bandwidth 1000 `
 ## Areas
 OSPF uses areas to reduce the number of routes that need to be propagated throughout the network. OSPF without areas can become unwieldly, and by dividing the network into areas, you reduce the amount of routing information sent from router to router.
 
