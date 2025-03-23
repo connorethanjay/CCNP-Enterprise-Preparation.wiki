@@ -1,10 +1,9 @@
 # OSPFv2/v3 configuration & theory
 OSPF is an open-standard, link-state routing protocol that was developed as an alternative for the distance vector based Routing Information Protocol (RIP). RIP was an acceptable routing protocol in the early days of networking and the internet. However, the RIP reliance on hop count as the only metric for determining best route quickly became problematic.
 
-OSPF offers faster convergence and scales much better with larger (much larger!) networks. Routers running OSPF have a "Map" of the network called a Link State Database. OSPF uses the Dijkstra Algorithm to determine the shortest path on the network.
+OSPF offers faster convergence and scales much better with larger (much larger!) networks. Routers running OSPF have a "Map" of the network called a Link State Database. OSPF uses the Dijkstra Algorithm to calculate the shortest path to each destination.
 
-# Terminology before delving in
-* Backbone area = The central area of an OSPF routing domain, where all other areas must connect to. When traffic must pass from one area to another, it must traverse the backbone.
+# Key concepts
 
 * ABR or Area Border Router - An Area Border router is a router with interfaces in two (or more) different areas. In other words, it connects one or more areas to the OSPF backbone area (Central area, area 0).
 
@@ -17,9 +16,21 @@ OSPF offers faster convergence and scales much better with larger (much larger!)
 * Metric - A routing metric is the value or criteria to compare and select the best route. In the case of OSPF, OSPF "cost" is a metric used to calculate the best path, and is determined by adding up the cost in terms of Bandwidth of individual links that make up the path. 
 ![image](https://github.com/JeC0nn0r/CNCS-Tech-Portfolio/assets/157050630/7d1f1336-c0ed-4e2e-881d-af3ff301c7f4)
 
-* Stub Areas - A stub area is shielded from external routes but still receive information about networks that belong to other areas of the same OSPF domain.
+## Areas
+OSPF uses areas to reduce the number of routes that need to be propagated throughout the network. OSPF without areas can become unwieldly, and by dividing the network into areas, you reduce the amount of routing information sent from router to router.
 
-* NSSA Areas - Used to import BGP prefixes as a type 7 LSA instead of a type 5 LSA. All the routers in the area must be configured as NSSA
+## Area Types
+
+* Backbone area (Area 0) - The core area of an OSPF routing domain, this area is where all other areas must connect to. When traffic must pass from one area to another, it must traverse the backbone area.
+
+* Standard areas - This is an area that is not stub based. By technicality this includes the backbone area.
+
+* Stub area - A stub area does not receive external routes but rather these are replaced with a default route, which reduces the OSPF topology alongside LSA overhead.
+
+* Totally stubby areas - This area is the same as a stub area, but with the addition that they do not receive type 3 LSAs. The Area Border Router also replaces external routes with a default route.
+
+* Not-so-stubby area - Also known as NSSA, this is similar to a stub area, but has the addition of an ASBR (autonomous system boundary router). Used to import BGP prefixes as a type 7 LSA instead of a type 5 LSA. All the routers in the area must be configured as NSSA.
+
 # OSPF Routing Protocol Messages
 
 * Hello packet - OSPF-enabled routers send hello packets out all OSPF-enabled interfaces to determine if a neighbor is present. If a neighbor is present, the routers will attempt to establish a neighbor adjacency. For a router to become adjacent with another router, they both must belong to the same area. They must also have the same subnet, timers, authentication (eg. password) and area type / stub flags.
