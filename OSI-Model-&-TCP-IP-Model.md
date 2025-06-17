@@ -10,7 +10,7 @@
 
 # TCP/IP Model
 
-* Application Layer (Provides the functions of OSI's L5, L6, and L7)
+* Application Layer (Provides all of the functions of OSI's L5, L6, and L7)
   * OSI Application Layer (L7)
   * OSI Presentation Layer (L6)
   * OSI Session Layer (L5)
