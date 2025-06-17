@@ -1,11 +1,16 @@
 # OSI Model
 
 * Layer 7 - Application: Interface for receiving and sending data
+  * Responsible for providing the protocols for applications to transmit traffic, HTTP is a layer 7 protocol.
 * Layer 6 - Presentation: Formatting of the data & encryption
 * Layer 5 - Session: Tracking of packets
+  * Session based protocols for application communication like SMB and RPC.
 * Layer 4 - Transport: End to end communication between devices
+  * TCP is layer 4 as it manages overall communication - Providing error control, assigning ports and sequences, and ensuring data is delivered correctly. UDP is also Layer 4 as it manages overall communication for its sub-protocols (eg. DNS)
 * Layer 3 - Network: Logical addressing and routing of packets (IP Addresses)
+  * IP & ICMP are network layer protocols.
 * Layer 2 - Data link: Hardware addressing (MAC addresses)
+  * Ethernet, Frame Relay, & Wi-Fi would be considered Data link layer protocols.
 * Layer 1 - Physical: Physical connection / media type
 
 # TCP/IP Model
