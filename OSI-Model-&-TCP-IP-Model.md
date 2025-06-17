@@ -3,6 +3,7 @@
 * Layer 7 - Application: Interface for receiving and sending data
   * Responsible for providing the protocols for applications to transmit traffic, HTTP is a layer 7 protocol.
 * Layer 6 - Presentation: Formatting of the data & encryption
+  * SSL and TLS (encryption protocols. The session is established in Layer 5 and formatted in layer 6)
 * Layer 5 - Session: Tracking of packets
   * Session based protocols for application communication like SMB and RPC.
 * Layer 4 - Transport: End to end communication between devices
