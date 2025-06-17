@@ -5,7 +5,7 @@ This is my repository for study materials, topologies, and notes in my studies f
 Notes will be stored in the Repository Wiki Tab, while any files (eg. GNS3 Projects) will be stored in the repository Code tab.
 
 ***
-### [[General Cisco Topics]]
+### [[General Topics]]
 
 ### [NET-499 CCNP ENCOR Preparatory Study (Fall 2025)](https://github.com/JellenHammer/CCNP-Enterprise-Independent-Study/wiki/CCNP-ENCOR-Exam-Topics)
 
