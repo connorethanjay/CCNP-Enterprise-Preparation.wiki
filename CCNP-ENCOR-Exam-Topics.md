@@ -42,7 +42,7 @@
 * 3.2 - Layer 3
   * 3.2.a Compare routing concepts of EIGRP and OSPF (advanced distance vector vs. link state, load balancing, path selection, path operations, metrics, and area types)
   * 3.2.b [[Configure simple OSPFv2/v3 environments, including multiple normal areas, summarization, and filtering (neighbor adjacency, point-to-point, and broadcast network types, and passive-interface)]]
-  * 3.2.c Configure and verify eBGP between directly connected neighbors (best path selection algorithm and neighbor relationships)
+  * [[3.2.c Configure and verify eBGP between directly connected neighbors (best path selection algorithm and neighbor relationships)]]
   * 3.2.d Describe policy-based routing
 * 3.3 - Wireless
   * 3.3.a Describe Layer 1 concepts, such as RF power, RSSI, SNR, interference, noise, bands, channels, and wireless client devices capabilities
