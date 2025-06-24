@@ -122,3 +122,15 @@ OSPF uses areas to reduce the number of routes that need to be propagated throug
 * LS Sequence Number: A unique numeral to filter out outdated and redundant LS on each LSA packet.
 * LS Checksum: A specific digit supplied to LS for comparison and error detection.
 * Length: Represents LSA packet length, which means the actual size of that LSA is whichever the LSA is being generated.
+---
+# Configuring OSPF
+
+### Starting OSPF configuration
+
+* `R1(config)#router ospf X`
+  * X = the OSPF process ID
+
+### Configuring a network to advertise
+
+* `R1(config-router)#network xxx.xxx.xxx.xxx xxx.xxx.xxx.xxx area X`
+  * Example being 192.168.1.0 0.0.0.255 (Wildcard masks, or reversed subnet masks!), then the area number
