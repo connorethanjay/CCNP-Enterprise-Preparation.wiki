@@ -37,3 +37,4 @@
 
 * RADIUS is an industry standard created by the IETF and supports the EAP protocol.
 * TACACS+ is a Cisco-proprietary protocol and does not support the EAP protocol.
+
