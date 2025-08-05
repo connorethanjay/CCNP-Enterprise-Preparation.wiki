@@ -65,8 +65,8 @@
   * 4.6 Configure and verify NETCONF and RESTCONF
 ## 5.0 - Security
   * 5.1 Configure and verify device access control
-    * 5.1.a [Lines and local user authentication]
-    * 5.1.b [Authentication and authorization using AAA]
+    * 5.1.a [Lines and local user authentication](Lines-and-local-user-authentication)
+    * 5.1.b [Authentication and authorization using AAA](Authentication-and-authorization-using-AAA)
   * 5.2 Configure and verify infrastructure security features
     * 5.2.a ACLs
     * 5.2.b CoPP
