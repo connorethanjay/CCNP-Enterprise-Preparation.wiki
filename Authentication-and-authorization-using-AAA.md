@@ -33,3 +33,7 @@
 * RADIUS is designed to combine Authentication with Authorization, while TACACS separates all AAA functions.
   * Essentially when receiving a reply for RADIUS traffic, you will receive both Authentication and Authorization information.
   * With TACACS+, starting a session for Authentication, you may receive Authorization traffic later after the first Authentication reply, which does not occur with RADIUS.
+
+
+* RADIUS is an industry standard created by the IETF and supports the EAP protocol.
+* TACACS+ is a Cisco-proprietary protocol and does not support the EAP protocol.
